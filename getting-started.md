@@ -6,111 +6,115 @@ nav_order: 2
 
 # Getting Started
 
-This guide walks you through watermarking your first batch of images.
+This guide walks you through resizing your first batch of images.
 
 ---
 
 ## 1. Install the app
 
-Download and install **BatchWatermark Image** from the Microsoft Store. Once installed, launch it from the Start menu.
+Download and install **BatchResize Image** from the Microsoft Store, then launch it from the Start menu.
 
 ---
 
 ## 2. Select your input folder
 
-Click **Browse** next to **Input Folder** and pick a folder containing your images.
+Click **Browse** next to **Input Folder** and choose a folder containing your images.
 
-Supported formats: **JPG, PNG, WebP, TIFF**
+Supported input formats: **JPG, PNG, WebP, TIFF**
 
-The app immediately counts how many supported images it found and will save results to a `watermarked` subfolder inside your input folder. You can change the subfolder name in the Output section.
+The app counts supported images immediately and saves outputs to a subfolder inside the same folder. By default, that subfolder is `resized`.
 
 ---
 
-## 3. Configure your watermark
+## 3. Choose a resize mode
 
-You can use an **image watermark**, a **text watermark**, or both at the same time.
+BatchResize Image gives you three resize modes:
 
-### Image watermark
-
-Enable the **Image** toggle, then click **Browse** to select a PNG, JPG, or WebP logo file.
-
-| Setting | What it does |
+| Mode | Best for |
 |---|---|
-| **Opacity** | How transparent the watermark is (0% = invisible, 100% = fully opaque) |
-| **Scale** | How wide the watermark is, as a percentage of the base image width |
+| **Custom** | Exact width and height you choose yourself |
+| **Presets** | Common targets like Instagram square, LinkedIn banner, or YouTube thumbnail |
+| **Constrain** | Limit one dimension while preserving aspect ratio |
 
-A scale of 20% on a 4000px-wide photo produces an 800px-wide watermark.
+In **Custom** mode, leave one dimension blank if you want the app to scale proportionally.
 
-### Text watermark
+---
 
-Enable the **Text** toggle, type your text, then choose a font, size, and color.
+## 4. Choose the fit behavior
 
-| Setting | What it does |
+The **Fit** controls decide how the source image adapts to the target shape.
+
+| Fit | What it does |
 |---|---|
-| **Font** | Any font installed on your Windows system |
-| **Size** | Font size in points (8–600) |
-| **Color** | Pick any color using the color swatch |
-| **Opacity** | How transparent the text is |
+| **Maintain AR** | Resizes to fit within the target bounds while preserving aspect ratio |
+| **Contain** | Adds background padding so the full image fits inside the target size |
+| **Crop to Fill** | Crops overflow so the output matches the exact dimensions |
+| **Fill** | Stretches the image to the target size |
+
+If you select **Crop to Fill**, the **Crop Focus** controls become active.
 
 ---
 
-## 4. Set the position
+## 5. Set crop focus when needed
 
-Use the **3×3 position grid** to place your watermark — corners, edges, or center.
+Crop focus is only relevant when:
 
-Enable **Repeat / Tile** to tile the watermark across the entire image instead of placing it once.
+- both width and height are set
+- **Fit** is set to **Crop to Fill**
 
-Adjust **Margin** (pixels from the edge) and **Rotation** (degrees, -180° to 180°) as needed.
+You can then choose:
 
----
+- **Anchor** — keep the `Top`, `Left`, `Center`, `Right`, or `Bottom` area visible
+- **Draw Template** — define one crop box on a sample image and reuse it across a consistent batch
 
-## 5. Preview before processing
-
-The **Preview** panel on the right shows a live preview using one image from your folder.
-
-Switch between **Watermarked**, **Original**, and **Split** views to compare. Use **Previous** and **Next** to cycle through sample images in the folder.
-
-The preview refreshes automatically as you adjust settings.
+Template crop works best when the images in the folder are framed similarly.
 
 ---
 
-## 6. Choose your output settings
+## 6. Preview before processing
+
+The **Preview** panel on the right uses sample images from your selected folder.
+
+- **Resized** — see the current output result
+- **Original** — see the source image
+- **Split** — compare original and output side by side
+- **Previous / Next** — move across images in the folder
+
+The preview refreshes automatically as you change settings.
+
+---
+
+## 7. Choose output settings
 
 In the **Output** card:
 
 | Setting | What it does |
 |---|---|
 | **Format** | Same as Input, JPG, PNG, or WebP |
-| **Folder** | Subfolder name created inside your input folder (default: `watermarked`) |
-| **Suffix** | Optional tag appended to the filename before the extension (e.g. `_wm`) |
-| **Skip existing** | Skip files that were already watermarked in a previous run |
-
-See [Output Formats](output-formats) for details on each format.
-
----
-
-## 7. Add EXIF metadata (optional)
-
-In the **EXIF Metadata** card, enter a **Copyright** notice and **Author** name. These are embedded into the output file's metadata — they don't appear on the image itself but show up in Properties > Details and metadata-aware apps.
+| **Folder** | Output subfolder created inside the input folder |
+| **Suffix** | Optional tag added before the file extension |
+| **Skip existing** | Skip files that already exist in the output folder |
+| **Strip EXIF metadata** | Remove metadata from the resized output |
 
 ---
 
-## 8. Watermark
+## 8. Resize the batch
 
-Click **Watermark N Images**. The button shows the exact count of images that will be processed.
+Click **Resize N Images**.
 
-While running:
-- A progress bar shows overall completion
-- The current filename scrolls through below the bar
-- Click **Cancel** at any time to stop mid-batch
+While processing:
 
-When done, an **Open Output Folder** button appears. Click it to see the results in Windows Explorer.
+- the progress bar shows overall completion
+- the current filename is shown below the bar
+- the run can be cancelled at any time
+
+When the batch completes, use **Open Output Folder** to jump straight to the results.
 
 ---
 
 ## Tips
 
-- **Both watermarks at once** — enable both the Image and Text toggles to composite them in a single pass.
-- **Skip existing** is on by default — safe to re-run with adjusted settings without reprocessing everything. Turn it off to overwrite previous outputs.
-- Check the **Activity Logs** (clipboard icon in the header) for error details if any files failed.
-- Use **Repeat / Tile** with a diagonal rotation (e.g. -30°) to create a full-coverage watermark pattern.
+- Use **Presets** for social-media work where exact dimensions matter.
+- Use **Contain** when you need exact dimensions without losing any part of the image.
+- Use **Crop to Fill** when the output shape matters more than preserving the entire frame.
+- Use **Draw Template** only on consistent batches, such as generated images or repeat studio shots.

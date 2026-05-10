@@ -6,80 +6,87 @@ nav_order: 4
 
 # Output Formats
 
-BatchWatermark Image can output in four formats. Here's how to choose.
+BatchResize Image can write outputs in four practical ways.
 
 ---
 
 ## Same as Input (default)
 
-Keeps each image in its original format. A JPG stays JPG, a PNG stays PNG, a WebP stays WebP.
+Keeps each image in its original format.
 
-**Use this when:** You don't need to change formats — you just want to apply the watermark and move on. It's the simplest option and avoids any unnecessary re-encoding.
+Examples:
+- JPG stays JPG
+- PNG stays PNG
+- WebP stays WebP
+- TIFF stays TIFF
+
+**Use this when:** you only need resized dimensions and do not want to change the file format.
 
 ---
 
 ## JPG
 
-JPEG compression — high quality (92%) with a small lossy artifact.
+JPEG is the best general-purpose export format for photographic content.
 
 **Pros:**
-- Smallest file sizes
-- Universal compatibility — every app, website, and print lab accepts JPG
-- Ideal for photographs (continuous-tone images without hard edges or text)
+- small files
+- universal compatibility
+- ideal for photos and general web uploads
 
 **Cons:**
-- Lossy — each save introduces a small amount of compression artifact
-- No transparency support
+- lossy compression
+- no transparency
 
-**Use JPG when:** You're sharing photos online, sending to a print lab, or need the smallest files. The 92% quality setting used by BatchWatermark Image is above the threshold where artifacts are visible under normal viewing.
+**Use JPG when:** you want small files and broad compatibility.
 
 ---
 
 ## PNG
 
-Lossless compression — no quality loss, larger files.
+PNG uses lossless compression and preserves sharp edges and transparency.
 
 **Pros:**
-- No compression artifacts — pixel-perfect output
-- Supports transparency (alpha channel)
-- Ideal for graphics, illustrations, logos, images with text overlays
+- no visible compression artifacts
+- supports transparency
+- ideal for graphics, UI captures, logos, and text-heavy images
 
 **Cons:**
-- Larger file sizes than JPG (often 3–5× bigger for photographic content)
+- larger files than JPG or WebP
 
-**Use PNG when:** Your images have hard edges, logos, or transparency — or when you want an archival copy with zero quality degradation.
+**Use PNG when:** quality fidelity matters more than file size.
 
 ---
 
 ## WebP
 
-A modern format from Google — smaller than JPG at equivalent quality.
+WebP is a modern web-first format with strong compression.
 
 **Pros:**
-- Excellent compression — smaller than JPG at similar quality
-- Supports transparency
-- Good for web distribution
+- often smaller than JPG at similar visual quality
+- supports transparency
+- good for web delivery
 
 **Cons:**
-- Not universally supported — some older software, print labs, and stock platforms don't accept WebP
-- Not the standard format for traditional photo workflows
+- less universal than JPG or PNG
+- some older tools and services still reject it
 
-**Use WebP when:** You're preparing watermarked images for web publishing and you know your platform supports it.
-
----
-
-## Format comparison at a glance
-
-| | Same as Input | JPG | PNG | WebP |
-|---|---|---|---|---|
-| Compression | Original | Lossy | Lossless | Lossy |
-| Transparency | Original | No | Yes | Yes |
-| File size | Original | Small | Large | Smallest |
-| Compatibility | Original | Universal | Good | Limited |
-| Best for | General use | Photos, sharing | Graphics, logos | Web |
+**Use WebP when:** your platform supports it and you want smaller output files.
 
 ---
 
-## A note on TIFF
+## Which format should I choose?
 
-BatchWatermark Image reads TIFF files as input but does not output TIFF. If your workflow requires TIFF output, export as PNG (lossless, same quality) and convert using a free tool like IrfanView or GIMP.
+| Goal | Best choice |
+|---|---|
+| Keep workflow simple | **Same as Input** |
+| Smallest broadly-compatible photo files | **JPG** |
+| Crisp graphics or transparency | **PNG** |
+| Web-first optimized output | **WebP** |
+
+---
+
+## Quality and metadata notes
+
+- The **Quality** slider affects **JPG** and **WebP**
+- **PNG** uses lossless compression, so the quality slider does not apply
+- **Strip EXIF metadata** removes metadata from the resized output

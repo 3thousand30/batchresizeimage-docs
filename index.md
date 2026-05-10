@@ -4,57 +4,57 @@ title: Home
 nav_order: 1
 ---
 
-# BatchWatermark Image
+# BatchResize Image
 
-**BatchWatermark Image** is a Windows desktop app by [3thousand30](https://3thousand30.com) that stamps image and text watermarks onto batches of photos — logos, copyright notices, signatures, and more.
+**BatchResize Image** is a Windows desktop app by [3thousand30](https://3thousand30.com) for resizing batches of images for web, social, email, marketplace, and everyday publishing workflows.
 
-[Get it on Microsoft Store](https://apps.microsoft.com/detail/9n3s7zrpxgph){: .btn .btn-blue }
+[Get it on Microsoft Store](https://apps.microsoft.com/detail/9PPKDVXPTLV0){: .btn .btn-blue }
 
-Point it at a folder. Configure your watermark. Click Watermark. Done.
+Point it at a folder. Choose a target size. Preview. Resize the whole batch.
 
 ---
 
 ## How it works
 
-1. **Select your input folder** — pick any folder of JPG, PNG, WebP, or TIFF images
-2. **Configure your watermark** — overlay a logo image, stamp custom text, or use both at once
-3. **Tune with preview** — compare original and watermarked versions side-by-side before processing
-4. **Watermark** — the app composites the watermark onto each image and saves results to a subfolder
+1. **Select your input folder** — pick a folder of JPG, PNG, WebP, or TIFF images
+2. **Choose the resize mode** — use exact custom dimensions, a preset, or constrain one side
+3. **Pick a fit strategy** — maintain aspect ratio, contain, crop to fill, or stretch
+4. **Preview before processing** — compare original and output using real images from the folder
+5. **Resize** — outputs are written to a subfolder inside your input folder
 
-Image processing happens locally on your machine. The app may request the Inter UI font from Google Fonts for display consistency when an internet connection is available.
+Image processing happens locally on your machine using Sharp. Your images are not uploaded to a server. The app may also request the Inter UI font from Google Fonts for display consistency when an internet connection is available.
 
 ---
 
 ## Key features
 
-- **Image watermark** — overlay a logo or PNG file at adjustable opacity and scale
-- **Text watermark** — stamp any text using any installed system font, with color and size control
-- **Both at once** — combine image and text watermarks in a single pass
-- **9-position grid** — place your watermark in any corner, edge, or center
-- **Repeat / Tile mode** — tile the watermark across the entire image
-- **Margin and rotation** — fine-tune offset and angle (-180° to 180°)
-- **Live preview** — watermarked vs original side-by-side before batch processing
-- **EXIF metadata** — embed Copyright and Author fields into output files
-- **Format conversion** — output as JPG, PNG, WebP, or keep the original format
-- **Filename suffix** — optionally append a tag like `_wm` to output filenames
-- **Skip existing files** — re-run safely without reprocessing already-watermarked images
-- **Batch progress** — real-time counter with per-error logging and cancel support
-- **Local image processing** — all processing happens on your device using Sharp
+- **Custom resize** — enter exact width and height
+- **Presets** — common social, banner, thumbnail, and screen sizes
+- **Constrain mode** — set a max width or max height without enlarging smaller images
+- **Crop to Fill** — generate exact dimensions by cropping overflow when needed
+- **Crop Focus** — keep the top, left, center, right, or bottom area visible after cropping
+- **Draw Template crop** — define one reusable crop box for a consistent batch
+- **Live preview** — switch between original, resized, and split preview modes
+- **Output options** — keep original format or export as JPG, PNG, or WebP
+- **Filename suffix** — append a tag like `_r` to output names
+- **Skip existing files** — rerun safely without reprocessing completed outputs
+- **Metadata control** — optionally strip EXIF data from the output
+- **Local processing** — no uploads, no cloud pipeline
 
 ---
 
 ## Documentation
 
-- [Getting Started](getting-started) — install and watermark your first batch
-- [Watermark Options](watermark-options) — image watermarks, text watermarks, positioning, and tiling
-- [Output Formats](output-formats) — JPG vs PNG vs WebP and when to use each
+- [Getting Started](getting-started) — resize your first batch
+- [Resize Options](resize-options) — modes, fit behavior, crop focus, and preview
+- [Output Formats](output-formats) — Same as Input vs JPG vs PNG vs WebP
 - [Troubleshooting](troubleshooting) — common issues and fixes
 
 ---
 
 ## Support
 
-Found a bug or have a question? Email [hello@3thousand30.com](mailto:hello@3thousand30.com) or [open an issue](https://github.com/3thousand30/batchwatermarkimage-docs/issues) on GitHub.
+Found a bug or have a question? Email [hello@3thousand30.com](mailto:hello@3thousand30.com) or [open an issue](https://github.com/3thousand30/batchresizeimage-docs/issues) on GitHub.
 
 ---
 

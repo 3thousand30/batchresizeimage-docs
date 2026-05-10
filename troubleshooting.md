@@ -10,92 +10,98 @@ nav_order: 5
 
 ## "No supported images found"
 
-The app only processes **JPG, PNG, WebP, and TIFF** files. Other formats (BMP, GIF, HEIC, RAW) are skipped.
+BatchResize Image only processes **JPG, PNG, WebP, and TIFF** files.
 
-HEIC (iPhone photos) must be converted before watermarking. Use the built-in Windows **Photos** app to export as JPG, or a free tool like [CopyTrans HEIC for Windows](https://www.copytrans.net/copytransheic/).
+If the folder contains HEIC, RAW, GIF, or BMP files, convert them first.
 
 ---
 
-## The Watermark button stays disabled
+## The Resize button stays disabled
 
 The button is disabled until:
 
-- An input folder with at least one supported image is selected
-- At least one watermark is configured (Image or Text toggle enabled with valid content)
+- an input folder is selected
+- the folder contains at least one supported image
+- the current resize settings are valid
 
-For the image watermark, a file must be selected. For the text watermark, the text field must not be empty.
-
----
-
-## Nothing happened — the progress bar showed 0 processed
-
-This usually means the output folder could not be created. Common causes:
-
-- **OneDrive or network folders** — watermarked images are saved locally first. If the output path is on a synced drive with access issues, folder creation can fail silently.
-- **Read-only or permission-restricted folders** — try changing the output subfolder, or move your images to a local path like `C:\Users\YourName\Pictures\`.
-
-Check the **Activity Logs** panel (clipboard icon in the header) for a "Failed —" entry with the exact error.
+Examples:
+- in **Custom** mode, width or height must be set
+- in **Constrain** mode, the constrain value must be valid
+- in **Draw Template** mode, the crop template must be defined before running
 
 ---
 
-## Some images failed, others succeeded
+## Crop Focus controls are missing
 
-Partial failures are shown in the Activity Logs with the filename and error message. Common causes:
+This is expected unless cropping is actually relevant.
 
-| Error | Fix |
+Crop focus only appears or activates when:
+
+- you are in **Custom** or **Preset** mode
+- both width and height are defined
+- **Fit** is set to **Crop to Fill**
+
+If **Contain** or **Maintain AR** is selected, there is no crop to control.
+
+---
+
+## The preview does not look like the output I expected
+
+Check these points:
+
+- **Contain** keeps the whole image and adds background padding
+- **Crop to Fill** trims overflow to hit exact dimensions
+- **Fill** stretches the image
+- **Draw Template** works best on consistent batches
+
+Use **Previous** and **Next** in the preview panel to test more than one image from the folder.
+
+---
+
+## The batch crop looks inconsistent across files
+
+This usually means the source images are not framed consistently enough for one crop rule.
+
+Try one of these:
+
+- switch from **Draw Template** to **Anchor**
+- use **Contain** instead of **Crop to Fill**
+- split the folder into smaller, more consistent batches
+
+---
+
+## Some files failed while others succeeded
+
+Check the **Activity Logs** panel for the exact filename and error.
+
+Common causes:
+
+| Problem | Likely cause |
 |---|---|
-| `Input file is missing` | The source file was moved or deleted while the batch was running |
-| `Input buffer contains unsupported image format` | The file has a supported extension but is corrupt or not a real image |
-| `Unable to write to output` | Output folder became unavailable mid-run (synced drive disconnected, full disk) |
+| Unsupported image buffer | file is corrupt or not a real image |
+| Output write failed | permission issue, sync folder issue, or full disk |
+| Missing input file | file moved or deleted during processing |
 
 ---
 
-## The preview doesn't update
+## The app will not start or crashes on launch
 
-The preview refreshes automatically after a short delay when you change settings. If it stops updating:
+- Make sure you are on Windows 10 or later
+- Reinstall from the Microsoft Store
+- Check for pending Windows updates
 
-- Click **Refresh** in the preview panel to force a new render
-- Make sure at least one watermark type is enabled and configured
-- If the folder was changed outside the app, re-select the input folder to reload the sample list
-
----
-
-## The watermark position looks different in the output than in the preview
-
-The preview uses a reduced-resolution version (max 1200px wide) for performance. The watermark scale and position are calculated relative to the preview image size, so small rounding differences can occur at very high resolutions. If placement precision matters, use a test run on a single image and open the output to verify.
+If the issue persists, [open an issue](https://github.com/3thousand30/batchresizeimage-docs/issues) and include what happened.
 
 ---
 
-## The watermark image has a white or black rectangle around it
+## Output folder will not open
 
-Your watermark file is likely a JPG with no transparency. JPG does not support alpha channels — the background of the watermark will be filled with a solid color.
+The **Open Output Folder** button opens the subfolder inside your input folder.
 
-Use a **PNG with a transparent background** as your watermark file for a clean overlay with no rectangular border.
-
----
-
-## The font I selected looks different in the output
-
-The text watermark uses the system font name exactly as listed in the font dropdown. The same font must be present on the machine where the images are processed. If the font renders differently, check that the correct font variant (Regular vs Bold vs Italic) is selected.
-
----
-
-## The app won't start or crashes on launch
-
-- Ensure you're running Windows 10 or later
-- Try reinstalling from the Microsoft Store
-- Check for a pending Windows update
-
-If the issue persists, [open an issue](https://github.com/3thousand30/batchwatermarkimage-docs/issues) with a description of what happens.
-
----
-
-## Output folder won't open
-
-The **Open Output Folder** button uses Windows Explorer. If it doesn't open, navigate manually to the subfolder inside your input folder (default name: `watermarked`).
+If Explorer does not open, navigate to it manually. The default output subfolder name is `resized`.
 
 ---
 
 ## Still stuck?
 
-Email [hello@3thousand30.com](mailto:hello@3thousand30.com) or [open an issue](https://github.com/3thousand30/batchwatermarkimage-docs/issues) on GitHub.
+Email [hello@3thousand30.com](mailto:hello@3thousand30.com) or [open an issue](https://github.com/3thousand30/batchresizeimage-docs/issues).
