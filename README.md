@@ -1,10 +1,10 @@
-# BatchResize Image - Documentation
+# Batch Resize Image - Documentation
 
-Official documentation for [BatchResize Image](https://3thousand30.com/batchresize-image.html), a local batch image resizing tool for Windows by [3thousand30](https://3thousand30.com).
+Official documentation for [Batch Resize Image](https://3thousand30.com/batchresize-image.html), a local batch image resizing tool for Windows by [3thousand30](https://3thousand30.com).
 
-## What is BatchResize Image?
+## What is Batch Resize Image?
 
-BatchResize Image helps you resize folders of images for web, social, email, marketplace, and general publishing workflows. Choose exact dimensions, use social presets, constrain one side, crop to fill, preview the result, and process the whole folder locally.
+Batch Resize Image helps you resize folders of images for web, social, email, marketplace, and general publishing workflows. Choose exact dimensions, use social presets, constrain one side, crop to fill, preview the result, and process the whole folder locally.
 
 ## Key features
 
@@ -27,7 +27,7 @@ BatchResize Image helps you resize folders of images for web, social, email, mar
 
 ## Privacy
 
-BatchResize Image does not upload your source images or resized outputs to 3thousand30 servers. Processing happens locally on your Windows device. See the [privacy policy](https://3thousand30.github.io/batchresizeimage-docs/privacy.html) for details.
+Batch Resize Image does not upload your source images or resized outputs to 3thousand30 servers. Processing happens locally on your Windows device. See the [privacy policy](https://3thousand30.github.io/batchresizeimage-docs/privacy.html) for details.
 
 ---
 

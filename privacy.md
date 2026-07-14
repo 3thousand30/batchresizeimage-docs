@@ -8,7 +8,7 @@ nav_order: 6
 
 **Last updated: May 2026**
 
-BatchResize Image is developed by [3thousand30](https://3thousand30.com).
+Batch Resize Image is developed by [3thousand30](https://3thousand30.com).
 
 ---
 
@@ -28,7 +28,7 @@ No sign-in or account is required.
 
 ## What stays on your device
 
-BatchResize Image processes your images locally on your Windows device and writes outputs to folders on your machine.
+Batch Resize Image processes your images locally on your Windows device and writes outputs to folders on your machine.
 
 Your last-used settings may also be stored locally in the app's data area so the app can restore your preferences.
 

@@ -6,7 +6,7 @@ nav_order: 3
 
 # Resize Options
 
-This page explains the resizing controls in BatchResize Image.
+This page explains the resizing controls in Batch Resize Image.
 
 ---
 
@@ -99,7 +99,7 @@ This is the fastest option for predictable batches.
 
 Draw a crop box on a sample image in the preview panel.
 
-BatchResize Image stores that crop as a relative template and applies it across the folder.
+Batch Resize Image stores that crop as a relative template and applies it across the folder.
 
 Use this when:
 - the batch is consistently framed

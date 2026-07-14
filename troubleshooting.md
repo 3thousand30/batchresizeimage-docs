@@ -10,7 +10,7 @@ nav_order: 5
 
 ## "No supported images found"
 
-BatchResize Image only processes **JPG, PNG, WebP, and TIFF** files.
+Batch Resize Image only processes **JPG, PNG, WebP, and TIFF** files.
 
 If the folder contains HEIC, RAW, GIF, or BMP files, convert them first.
 

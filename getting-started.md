@@ -12,7 +12,7 @@ This guide walks you through resizing your first batch of images.
 
 ## 1. Install the app
 
-Download and install **BatchResize Image** from the Microsoft Store, then launch it from the Start menu.
+Download and install **Batch Resize Image** from the Microsoft Store, then launch it from the Start menu.
 
 ---
 
@@ -28,7 +28,7 @@ The app counts supported images immediately and saves outputs to a subfolder ins
 
 ## 3. Choose a resize mode
 
-BatchResize Image gives you three resize modes:
+Batch Resize Image gives you three resize modes:
 
 | Mode | Best for |
 |---|---|

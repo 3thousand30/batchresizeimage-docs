@@ -6,7 +6,7 @@ nav_order: 4
 
 # Output Formats
 
-BatchResize Image can write outputs in four practical ways.
+Batch Resize Image can write outputs in four practical ways.
 
 ---
 

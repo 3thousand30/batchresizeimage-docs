@@ -7,7 +7,7 @@ nav_exclude: true
 
 # Product Identity
 
-These values come from the Microsoft Partner Center product identity for **BatchResize Image**.
+These values come from the Microsoft Partner Center product identity for **Batch Resize Image**.
 
 ---
 
@@ -15,7 +15,7 @@ These values come from the Microsoft Partner Center product identity for **Batch
 
 | Field | Value |
 |---|---|
-| Product name | `BatchResize Image` |
+| Product name | `Batch Resize Image` |
 | Package/Identity/Name | `3thousand30.BatchResizeImage` |
 | Package/Identity/Publisher | `CN=E14D692B-4187-45B6-AD07-A0B1A442605F` |
 | Publisher display name | `3thousand30` |

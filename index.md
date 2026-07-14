@@ -4,9 +4,9 @@ title: Home
 nav_order: 1
 ---
 
-# BatchResize Image
+# Batch Resize Image
 
-**BatchResize Image** is a Windows desktop app by [3thousand30](https://3thousand30.com) for resizing batches of images for web, social, email, marketplace, and everyday publishing workflows.
+**Batch Resize Image** is a Windows desktop app by [3thousand30](https://3thousand30.com) for resizing batches of images for web, social, email, marketplace, and everyday publishing workflows.
 
 [Get it on Microsoft Store](https://apps.microsoft.com/detail/9PPKDVXPTLV0){: .btn .btn-blue }
 
